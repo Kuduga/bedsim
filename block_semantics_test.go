@@ -211,7 +211,7 @@ func TestSimulatorCompleteBlockSemanticsProvider(t *testing.T) {
 }
 
 func TestBambooDoesNotInvalidateSimulation(t *testing.T) {
-	sim := &Simulator{World: blockMovementWorld{b: block.Bamboo{}}}
+	sim := &Simulator{World: blockMovementWorld{b: bambooBlock()}}
 	if !sim.simulationIsReliable(newBaseState()) {
 		t.Fatal("bamboo should use ordinary collision simulation")
 	}

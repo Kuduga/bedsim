@@ -1,6 +1,6 @@
 module github.com/oomph-ac/bedsim
 
-go 1.26.1
+go 1.26.0
 
 require (
 	github.com/chewxy/math32 v1.11.1
@@ -21,3 +21,7 @@ require (
 	golang.org/x/net v0.56.0 // indirect
 	golang.org/x/text v0.38.0 // indirect
 )
+
+replace github.com/df-mc/dragonfly => github.com/kuduga/dragonfly v0.0.0-20261211151834-a5a3cf2e0e30
+
+replace github.com/sandertv/gophertunnel => github.com/kuduga/gophertunnel v0.0.0-20261211105224-38619cf2be6d
